@@ -1,0 +1,42 @@
+{
+  "evaluation_bank_name": "Expert-validated 500-question test bank",
+  "total_questions_reported_in_manuscript": 500,
+  "fields": {
+    "Field_1": "Fundamental knowledge of pavements and bridges",
+    "Field_2": "Pavement distresses",
+    "Field_3": "Pavement monitoring and maintenance",
+    "Field_4": "Bridge distresses",
+    "Field_5": "Bridge monitoring and maintenance"
+  },
+  "questions_per_field": 100,
+  "answer_format": "Four-option single-choice question",
+  "chance_level": "25% for each field and task category",
+  "task_category_distribution_per_field": {
+    "basic_recall": 30,
+    "diagnostic_analysis": 50,
+    "maintenance_decision": 20
+  },
+  "total_task_category_distribution": {
+    "basic_recall": 150,
+    "diagnostic_analysis": 250,
+    "maintenance_decision": 100
+  },
+  "leakage_control_summary": {
+    "initial_candidate_questions": 542,
+    "flagged_by_tfidf_cosine_screening": 118,
+    "excluded_after_expert_review": 42,
+    "rewritten_after_expert_review": 76,
+    "final_retained_questions": 500,
+    "screening_representation": "TF-IDF lexical vectors",
+    "similarity_metric": "cosine similarity",
+    "manual_review_threshold": "S_i > 0.85"
+  },
+  "expert_agreement_summary": {
+    "direct_agreement_questions": 462,
+    "initial_agreement_rate": "92.4%",
+    "consensus_discussion_questions": 38,
+    "wording_revised_questions": 32,
+    "answer_choice_or_reference_answer_adjusted_questions": 6,
+    "additional_removed_at_final_validation": 0
+  }
+}

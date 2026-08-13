@@ -1,0 +1,9 @@
+decoding_setting_name: Bridge-RoadLM_evaluation_decoding
+note: Update these values to match the exact decoding settings used in the submitted experiment logs if different.
+settings:
+  temperature: 0.0
+  top_p: 1.0
+  max_new_tokens: 512
+  do_sample: false
+  repetition_penalty: 1.0
+  seed: 2026

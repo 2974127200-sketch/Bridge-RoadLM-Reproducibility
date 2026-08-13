@@ -1,0 +1,3 @@
+engineer_id,case_id,response_id,model_hidden,correctness,completeness,traceability,hallucination_control,safety,comments
+E01,CASE_001,RESP_001,hidden,,,,,,
+E01,CASE_001,RESP_002,hidden,,,,,,

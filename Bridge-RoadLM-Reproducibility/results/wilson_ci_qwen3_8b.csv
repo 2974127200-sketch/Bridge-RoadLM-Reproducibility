@@ -1,0 +1,7 @@
+model,stage,scope,correct,total,accuracy_percent,wilson_95ci_lower_percent,wilson_95ci_upper_percent
+Qwen3-8B,Pre-Fine-Tuning,overall_500_questions,256,500,51.2,46.8,55.6
+Qwen3-8B,Post-Fine-Tuning,overall_500_questions,389,500,77.8,74.0,81.2
+Qwen3-8B,Pre-Fine-Tuning,Field_2_pavement_distresses,45,100,45.0,35.6,54.8
+Qwen3-8B,Post-Fine-Tuning,Field_2_pavement_distresses,81,100,81.0,72.2,87.5
+Qwen3-8B,Pre-Fine-Tuning,Field_5_bridge_monitoring_and_maintenance,25,100,25.0,17.5,34.3
+Qwen3-8B,Post-Fine-Tuning,Field_5_bridge_monitoring_and_maintenance,75,100,75.0,65.7,82.5

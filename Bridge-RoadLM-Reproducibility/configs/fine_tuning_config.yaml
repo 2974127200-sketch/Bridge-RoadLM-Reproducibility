@@ -1,0 +1,52 @@
+experiment_name: Bridge-RoadLM_PEFT_LoRA_APOLLO_BAdam
+models:
+  - DeepSeek-R1-1.5B-Distill
+  - DeepSeek-R1-7B-Distill
+  - Gemma-3-4B-Instruct
+  - LLaMA-3.1-8B
+  - LLaMA-3.2-3B
+  - Qwen2.5-3B-Instruct
+  - Qwen2.5-7B-Instruct
+  - Qwen3-4B-Instruct
+  - Qwen3-8B
+training_protocol:
+  learning_rate: 5.0e-5
+  logging_steps: 5
+  max_sequence_length_tokens: 2048
+  per_device_batch_size: 8
+  gradient_accumulation_steps: 1
+  effective_batch_size: 8
+  compute_type: bf16
+  quantization: not_used
+  epochs: 3
+peft:
+  method: LoRA
+  lora_rank: 64
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_layers:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+  target_layer_note: For architectures with different naming conventions, use the corresponding attention projection and feed-forward linear layers.
+optimizer_update:
+  apollo:
+    role: optimizer_update_method
+    rank: 16
+    scale: 32
+    target: all
+    update_interval: 200
+  badam:
+    role: layer_wise_memory_efficient_update_strategy_used_with_APOLLO
+    mode: layer
+    switch_interval: 50
+    switch_mode: ascending
+    update_ratio: 0.05
+hardware:
+  gpu: NVIDIA A100
+  average_training_time_per_model: approximately_2h10min
+interpretation_note: The common configuration supports controlled comparison under a unified protocol but is not claimed to be individually optimal for every model family or parameter scale.

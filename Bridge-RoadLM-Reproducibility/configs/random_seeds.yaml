@@ -1,0 +1,6 @@
+random_seeds:
+  corpus_processing_seed: 2026
+  grouped_split_seed: 2026
+  evaluation_order_seed: 2026
+  blinded_scoring_anonymization_seed: 2026
+note: These seeds are provided for reproducibility of public scripts and should be aligned with the submitted experimental logs.

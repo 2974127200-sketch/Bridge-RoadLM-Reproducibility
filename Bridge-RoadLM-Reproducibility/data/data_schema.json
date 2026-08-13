@@ -1,0 +1,18 @@
+{
+  "dataset_name": "Bridge-Road Corpus",
+  "total_instruction_following_samples_reported_in_manuscript": 10000,
+  "format": "Alpaca-style instruction-following format with reproducibility metadata",
+  "required_fields": {
+    "sample_id": "Unique sample identifier.",
+    "instruction": "Single-turn task instruction, such as specification-based retrieval, defect interpretation, monitoring judgment, or preliminary maintenance suggestion generation.",
+    "input": "Optional engineering context, inspection-style description, or source-derived scenario. May be empty.",
+    "output": "Reference answer used for supervised fine-tuning. Public examples are anonymized and do not reproduce copyrighted clauses.",
+    "knowledge_field": "One of Field_1 to Field_5: fundamental knowledge of pavements and bridges; pavement distresses; pavement monitoring and maintenance; bridge distresses; bridge monitoring and maintenance.",
+    "task_category": "One of basic_recall, diagnostic_analysis, maintenance_decision.",
+    "source_document_id": "Metadata identifier for source document category.",
+    "source_section_id": "Metadata identifier for source clause, table, paragraph, or semantically continuous section.",
+    "source_group_id": "Grouping key used for source-clause-level train/validation/test partitioning.",
+    "split": "train, validation, or test after source-clause-level grouped split."
+  },
+  "public_release_note": "This schema describes the complete corpus structure. The complete source-derived corpus is not publicly redistributed because it was constructed from copyrighted specifications, standards, manuals, and professional documents."
+}
